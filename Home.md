@@ -6,5 +6,13 @@
 1. SHOPPING MALLS
 1. HOSPITALS
 
-https://cpimg.tistatic.com/06077542/b/4/tr:w-300/500ml-Automatic-Soap-Cum-Hand-Sanitizer-Dispenser.jpg
+![SANITIZER DISPENSER](https://m.media-amazon.com/images/I/514UxSq0BeL._AC_SS350_.jpg)
+![TOOTHPASTE DISPENSER](https://img.grouponcdn.com/deal/4pWqz9AA7nBayqgTgWVCJZnzq54/4p-1200x720/v1/t600x362.jpg)
 
+### COMPONENETS
+|SL NO|COMPONENTS|
+|1|PROXIMITY SENSOR|
+|2|DC WATER PUMP|
+|3|TIP 32C PNP TRANSISTOR|
+|4|IN4007 DIODE|
+|5|AQUARIUM TUBING|
